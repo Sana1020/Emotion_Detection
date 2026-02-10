@@ -69,10 +69,10 @@ if options == 'Video':
                     cv2.putText(frame, detected_emotion, (50, 50), cv2.FONT_HERSHEY_SIMPLEX, 1, (0, 0, 255), 2)
                     st_frame.image(frame, channels="BGR", caption=f"Frame {frame_count}")
             video.release()
-            cv2.destroyAllWindows()  # حل مشكلة الملف مفتوح
+            cv2.destroyAllWindows() 
             st.write("Video processing completed.")
         finally:
-            # محاولة حذف الملف مؤمنة من PermissionError
+            PermissionError
             try:
                 os.remove(video_path)
             except PermissionError:
